@@ -1,0 +1,69 @@
+/* static/evidence-styles.css */
+
+.evidence-modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .5);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+}
+
+.evidence-modal-backdrop.open {
+    display: flex;
+}
+
+.evidence-modal {
+    background: #fff;
+    color: #2c3e50;
+    max-width: 560px;
+    width: 90%;
+    max-height: 85vh;
+    overflow-y: auto;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, .3);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.evidence-modal h3 {
+    margin-top: 0;
+}
+
+.evidence-modal-footer {
+    text-align: right;
+    margin-top: 16px;
+}
+
+.evidence-divider {
+    margin: 16px 0;
+    border: none;
+    border-top: 1px solid #eee;
+}
+
+.evidence-badge-warning,
+.evidence-badge-success {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.evidence-badge-warning {
+    background: #fdecc8;
+    color: #9c6a00;
+}
+
+.evidence-badge-success {
+    background: #d5f5e3;
+    color: #1b7a43;
+}
+
+.evidence-note {
+    font-size: 12px;
+    color: #7f8c8d;
+    margin: 8px 0;
+}
